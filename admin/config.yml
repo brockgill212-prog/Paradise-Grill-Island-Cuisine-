@@ -1,0 +1,74 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+publish_mode: simple
+
+collections:
+  - name: "site"
+    label: "Site Settings"
+    files:
+      - file: "content/site.json"
+        label: "General"
+        name: "general"
+        fields:
+          - { label: "Business Name", name: "businessName", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Phone (display)", name: "phone", widget: "string" }
+          - { label: "Phone (raw numbers)", name: "phoneRaw", widget: "string" }
+          - { label: "Address", name: "address", widget: "string" }
+          - { label: "Facebook URL", name: "facebook", widget: "string" }
+          - { label: "Hero Background", name: "heroBackground", widget: "image" }
+
+  - name: "hours"
+    label: "Hours"
+    files:
+      - file: "content/hours.json"
+        label: "Hours"
+        name: "hours"
+        fields:
+          - { label: "Monday", name: "monday", widget: "string" }
+          - { label: "Tuesday", name: "tuesday", widget: "string" }
+          - { label: "Wednesday", name: "wednesday", widget: "string" }
+          - { label: "Thursday", name: "thursday", widget: "string" }
+          - { label: "Friday", name: "friday", widget: "string" }
+          - { label: "Saturday", name: "saturday", widget: "string" }
+          - { label: "Sunday", name: "sunday", widget: "string" }
+          - { label: "Note", name: "note", widget: "string", required: false }
+
+  - name: "menu"
+    label: "Menu"
+    files:
+      - file: "content/menu.json"
+        label: "Menu Sections"
+        name: "menu"
+        fields:
+          - label: "Sections"
+            name: "Sections"
+            widget: "list"
+            fields:
+              - { label: "Section Name", name: "section", widget: "string" }
+              - label: "Items"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Name", name: "name", widget: "string" }
+                  - { label: "Price", name: "price", widget: "string" }
+              - { label: "Section Note", name: "note", widget: "string", required: false }
+
+  - name: "reviews"
+    label: "Reviews"
+    files:
+      - file: "content/reviews.json"
+        label: "Reviews"
+        name: "reviews"
+        fields:
+          - label: "Entries"
+            name: "Entries"
+            widget: "list"
+            fields:
+              - { label: "Rating (1-5)", name: "rating", widget: "number", min: 1, max: 5 }
+              - { label: "Text", name: "text", widget: "text" }

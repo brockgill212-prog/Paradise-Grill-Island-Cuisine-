@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Hours & Location • Paradise Grill</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script defer src="app.js"></script></head><body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html"><span>Paradise Grill</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="visit.html" style="font-weight:800;color:var(--teal)">Hours & Location</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn" href="tel:12705197008">Call</a>
+    </nav>
+    <button class="burger" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+  </div>
+  <div class="mobile-panel">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="visit.html">Hours & Location</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn" href="tel:12705197008">Call</a>
+  </div>
+</header>
+<section class="section">
+  <div class="container">
+    <h2>Hours & Location</h2>
+    <div class="info-grid" style="margin-top:10px">
+      <div class="card">
+        <h3>Hours</h3>
+        <div data-hours></div>
+      </div>
+      <div class="card map">
+        <h3>Find Us</h3>
+        <p class="tag" style="color:var(--muted)">The Shed Parking Lot • <span class="address">1927 Irvin Cobb Dr, Paducah, KY</span></p>
+        <iframe title="Map to Paradise Grill" src="https://www.google.com/maps?q=1927+Irvin+Cobb+Dr,+Paducah,+KY&output=embed" loading="lazy"></iframe>
+      </div>
+      <div class="card">
+        <h3>Contact</h3>
+        <p><a class="btn block" href="tel:12705197008">Call (270) 519-7008</a></p>
+        <p><a class="btn block outline facebook-link" href="#" target="_blank" rel="noopener">Message on Facebook</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer"><div class="container">
+  <div>© 2025 Paradise Grill Beach Cuisine</div><div class="address">1927 Irvin Cobb Dr, Paducah, KY</div>
+</div></footer></body></html>

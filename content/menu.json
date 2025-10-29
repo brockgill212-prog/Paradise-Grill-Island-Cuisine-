@@ -1,0 +1,89 @@
+[
+  {
+    "section": "Appetizers",
+    "items": [
+      {
+        "name": "Spam Egg Rolls",
+        "price": "$6"
+      }
+    ]
+  },
+  {
+    "section": "Entr\u00e9es",
+    "items": [
+      {
+        "name": "Kalua Pork and Cabbage",
+        "price": "$16"
+      },
+      {
+        "name": "Teriyaki Chicken \u2014 Seattle Style",
+        "price": "$14"
+      },
+      {
+        "name": "Huli Huli BBQ Chicken",
+        "price": "$14"
+      },
+      {
+        "name": "Yakisoba Noodle Bowl",
+        "price": "$13"
+      },
+      {
+        "name": "Spam Fried Rice Plate",
+        "price": "$13"
+      },
+      {
+        "name": "Combination Plate (3 meats + 1 starch)",
+        "price": "$18"
+      }
+    ],
+    "note": "Entr\u00e9es served with White Rice or Spam Fried Rice, Potato Mac Salad, or Yakisoba Noodles."
+  },
+  {
+    "section": "Current Special",
+    "items": [
+      {
+        "name": "Loco Moco \u201cCrazy George\u201d",
+        "price": "$14"
+      }
+    ]
+  },
+  {
+    "section": "Sides",
+    "items": [
+      {
+        "name": "Potato Macaroni Salad",
+        "price": "$5"
+      },
+      {
+        "name": "Cucumbers and Onions",
+        "price": "$5"
+      }
+    ]
+  },
+  {
+    "section": "Desserts",
+    "items": [
+      {
+        "name": "Island Creek Pecan-Bread",
+        "price": "$5"
+      },
+      {
+        "name": "Butter Coconut Mochi",
+        "price": "$3"
+      }
+    ]
+  },
+  {
+    "section": "Drinks",
+    "items": [
+      {
+        "name": "Jumex (Strawberry-Banana, Guava, Mango, Apricot)",
+        "price": "$3"
+      },
+      {
+        "name": "Bottled Water",
+        "price": "$1.50"
+      }
+    ]
+  }
+]
